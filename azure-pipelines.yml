@@ -1,0 +1,9 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: echo "Hello Preeti 🎉 Your first pipeline is running successfully!"
+  displayName: 'Run a one-line script'
